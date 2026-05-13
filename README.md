@@ -184,6 +184,6 @@ Laporan lengkap UTS tersedia dalam format PDF:
 
 **© 2024 · Dzaky Rahman Ikhsan · NIM 202431004 · Kelas A**
 
-*Mata Kuliah Pengolahan Citra Digital*
+[`ITPLN`](itpln.ac.id)
 
 </div>
